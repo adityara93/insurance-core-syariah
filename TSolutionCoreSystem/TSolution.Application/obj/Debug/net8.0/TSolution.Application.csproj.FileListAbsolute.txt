@@ -1,0 +1,17 @@
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\bin\Debug\net8.0\TSolution.Application.deps.json
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\bin\Debug\net8.0\TSolution.Application.dll
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\bin\Debug\net8.0\TSolution.Application.pdb
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\bin\Debug\net8.0\TSolution.Domain.dll
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\bin\Debug\net8.0\TSolution.Infrastructure.dll
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\bin\Debug\net8.0\TSolution.Domain.pdb
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\bin\Debug\net8.0\TSolution.Infrastructure.pdb
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\obj\Debug\net8.0\TSolution.Application.csproj.AssemblyReference.cache
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\obj\Debug\net8.0\TSolution.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\obj\Debug\net8.0\TSolution.Application.AssemblyInfoInputs.cache
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\obj\Debug\net8.0\TSolution.Application.AssemblyInfo.cs
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\obj\Debug\net8.0\TSolution.Application.csproj.CoreCompileInputs.cache
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\obj\Debug\net8.0\TSolutio.B13BAE5C.Up2Date
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\obj\Debug\net8.0\TSolution.Application.dll
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\obj\Debug\net8.0\refint\TSolution.Application.dll
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\obj\Debug\net8.0\TSolution.Application.pdb
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Application\obj\Debug\net8.0\ref\TSolution.Application.dll

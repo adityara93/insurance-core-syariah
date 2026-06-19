@@ -1,0 +1,11 @@
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\bin\Debug\net8.0\TSolution.Domain.deps.json
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\bin\Debug\net8.0\TSolution.Domain.dll
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\bin\Debug\net8.0\TSolution.Domain.pdb
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\obj\Debug\net8.0\TSolution.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\obj\Debug\net8.0\TSolution.Domain.AssemblyInfoInputs.cache
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\obj\Debug\net8.0\TSolution.Domain.AssemblyInfo.cs
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\obj\Debug\net8.0\TSolution.Domain.csproj.CoreCompileInputs.cache
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\obj\Debug\net8.0\TSolution.Domain.dll
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\obj\Debug\net8.0\refint\TSolution.Domain.dll
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\obj\Debug\net8.0\TSolution.Domain.pdb
+D:\Project ARP\InsuranceCore\TSolutionCoreSystem\TSolution.Domain\obj\Debug\net8.0\ref\TSolution.Domain.dll

@@ -1,0 +1,704 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.api\\tsolution.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|solutionrelative:tsolution.api\\tsolution.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|solutionrelative:tsolution.api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.application\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|solutionrelative:tsolution.application\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.application\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|solutionrelative:tsolution.application\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|solutionrelative:tsolution.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|solutionrelative:tsolution.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.api\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|solutionrelative:tsolution.api\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.api\\controllers\\claimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|solutionrelative:tsolution.api\\controllers\\claimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.api\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8A5451D-7BE4-404D-971E-119EE24BECBD}|TSolution.API\\TSolution.API.csproj|solutionrelative:tsolution.api\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.application\\interfaces\\ipolicyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|solutionrelative:tsolution.application\\interfaces\\ipolicyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.application\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|solutionrelative:tsolution.application\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.application\\services\\policyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|solutionrelative:tsolution.application\\services\\policyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.application\\interfaces\\iclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|solutionrelative:tsolution.application\\interfaces\\iclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.application\\dtos\\claimdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|solutionrelative:tsolution.application\\dtos\\claimdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.application\\dtos\\policydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|solutionrelative:tsolution.application\\dtos\\policydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.application\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E131A8C-AA12-40D3-921D-699E49D86423}|TSolution.Application\\TSolution.Application.csproj|solutionrelative:tsolution.application\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\persistence\\configurations\\agentconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\persistence\\configurations\\agentconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\persistence\\configurations\\proposalconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\persistence\\configurations\\proposalconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\repositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\repositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\persistence\\configurations\\claimconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\persistence\\configurations\\claimconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\persistence\\configurations\\policyconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\persistence\\configurations\\policyconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\persistence\\configurations\\productconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\persistence\\configurations\\productconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.infrastructure\\persistence\\configurations\\customerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1E6572-57EF-4DA1-A479-BA3070E13320}|TSolution.Infrastructure\\TSolution.Infrastructure.csproj|solutionrelative:tsolution.infrastructure\\persistence\\configurations\\customerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\entities\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\entities\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\entities\\contribution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\entities\\contribution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\entities\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\entities\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\entities\\proposal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\entities\\proposal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\entities\\agent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\entities\\agent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\enums\\claimstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\enums\\claimstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\enums\\policystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\enums\\policystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|d:\\project arp\\insurancecore\\tsolutioncoresystem\\tsolution.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADEE3D4-2062-4424-B368-E4F477DF8724}|TSolution.Domain\\TSolution.Domain.csproj|solutionrelative:tsolution.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TSolution.API",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\TSolution.API.csproj",
+              "RelativeDocumentMoniker": "TSolution.API\\TSolution.API.csproj",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\TSolution.API.csproj",
+              "RelativeToolTip": "TSolution.API\\TSolution.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-19T05:33:21.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\appsettings.json",
+              "RelativeDocumentMoniker": "TSolution.API\\appsettings.json",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\appsettings.json",
+              "RelativeToolTip": "TSolution.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-19T05:08:20.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClaimController.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\Controllers\\ClaimController.cs",
+              "RelativeDocumentMoniker": "TSolution.API\\Controllers\\ClaimController.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\Controllers\\ClaimController.cs",
+              "RelativeToolTip": "TSolution.API\\Controllers\\ClaimController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:46:27.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PolicyController.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\Controllers\\PolicyController.cs",
+              "RelativeDocumentMoniker": "TSolution.API\\Controllers\\PolicyController.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\Controllers\\PolicyController.cs",
+              "RelativeToolTip": "TSolution.API\\Controllers\\PolicyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:45:51.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "TSolution.API\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "TSolution.API\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwBwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:45:13.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "TSolution.API\\Models\\ApiResponse.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "TSolution.API\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:44:19.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClaimService.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Services\\ClaimService.cs",
+              "RelativeDocumentMoniker": "TSolution.Application\\Services\\ClaimService.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Services\\ClaimService.cs",
+              "RelativeToolTip": "TSolution.Application\\Services\\ClaimService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwCUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:36:29.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "TSolution.Application\\Services\\CustomerService.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Services\\CustomerService.cs",
+              "RelativeToolTip": "TSolution.Application\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:33:58.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IPolicyService.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Interfaces\\IPolicyService.cs",
+              "RelativeDocumentMoniker": "TSolution.Application\\Interfaces\\IPolicyService.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Interfaces\\IPolicyService.cs",
+              "RelativeToolTip": "TSolution.Application\\Interfaces\\IPolicyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:32:48.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\Program.cs",
+              "RelativeDocumentMoniker": "TSolution.API\\Program.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.API\\Program.cs",
+              "RelativeToolTip": "TSolution.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:16:02.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Repositories\\IRepository.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:55:18.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Repositories\\Repository.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:55:30.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PolicyService.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Services\\PolicyService.cs",
+              "RelativeDocumentMoniker": "TSolution.Application\\Services\\PolicyService.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Services\\PolicyService.cs",
+              "RelativeToolTip": "TSolution.Application\\Services\\PolicyService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:35:43.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IClaimService.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Interfaces\\IClaimService.cs",
+              "RelativeDocumentMoniker": "TSolution.Application\\Interfaces\\IClaimService.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Interfaces\\IClaimService.cs",
+              "RelativeToolTip": "TSolution.Application\\Interfaces\\IClaimService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:33:23.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Interfaces\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "TSolution.Application\\Interfaces\\ICustomerService.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\Interfaces\\ICustomerService.cs",
+              "RelativeToolTip": "TSolution.Application\\Interfaces\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:32:14.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClaimDto.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\DTOs\\ClaimDto.cs",
+              "RelativeDocumentMoniker": "TSolution.Application\\DTOs\\ClaimDto.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\DTOs\\ClaimDto.cs",
+              "RelativeToolTip": "TSolution.Application\\DTOs\\ClaimDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:31:36.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PolicyDto.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\DTOs\\PolicyDto.cs",
+              "RelativeDocumentMoniker": "TSolution.Application\\DTOs\\PolicyDto.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\DTOs\\PolicyDto.cs",
+              "RelativeToolTip": "TSolution.Application\\DTOs\\PolicyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:31:06.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\DTOs\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "TSolution.Application\\DTOs\\CustomerDto.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Application\\DTOs\\CustomerDto.cs",
+              "RelativeToolTip": "TSolution.Application\\DTOs\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:30:24.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAnwA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:56:26.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AgentConfig.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\AgentConfig.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Persistence\\Configurations\\AgentConfig.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\AgentConfig.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Persistence\\Configurations\\AgentConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAnwAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:10:11.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:55:54.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:53:52.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProposalConfig.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\ProposalConfig.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Persistence\\Configurations\\ProposalConfig.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\ProposalConfig.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Persistence\\Configurations\\ProposalConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:15:21.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Repositories\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Repositories\\IUnitOfWork.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Repositories\\IUnitOfWork.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Repositories\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:55:44.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ClaimConfig.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\ClaimConfig.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Persistence\\Configurations\\ClaimConfig.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\ClaimConfig.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Persistence\\Configurations\\ClaimConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:55:03.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PolicyConfig.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\PolicyConfig.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Persistence\\Configurations\\PolicyConfig.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\PolicyConfig.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Persistence\\Configurations\\PolicyConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:54:48.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductConfig.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\ProductConfig.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Persistence\\Configurations\\ProductConfig.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\ProductConfig.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Persistence\\Configurations\\ProductConfig.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:54:36.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CustomerConfig.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\CustomerConfig.cs",
+              "RelativeDocumentMoniker": "TSolution.Infrastructure\\Persistence\\Configurations\\CustomerConfig.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Infrastructure\\Persistence\\Configurations\\CustomerConfig.cs",
+              "RelativeToolTip": "TSolution.Infrastructure\\Persistence\\Configurations\\CustomerConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:54:22.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Exceptions\\DomainException.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "TSolution.Domain\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:49:35.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Claim.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Claim.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Entities\\Claim.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Claim.cs",
+              "RelativeToolTip": "TSolution.Domain\\Entities\\Claim.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:48:42.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Contribution.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Contribution.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Entities\\Contribution.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Contribution.cs",
+              "RelativeToolTip": "TSolution.Domain\\Entities\\Contribution.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:46:08.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Policy.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Policy.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Entities\\Policy.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Policy.cs",
+              "RelativeToolTip": "TSolution.Domain\\Entities\\Policy.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:45:29.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Proposal.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Proposal.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Entities\\Proposal.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Proposal.cs",
+              "RelativeToolTip": "TSolution.Domain\\Entities\\Proposal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:44:54.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "TSolution.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:43:53.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Agent.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Agent.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Entities\\Agent.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Agent.cs",
+              "RelativeToolTip": "TSolution.Domain\\Entities\\Agent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:42:59.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Entities\\Customer.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Entities\\Customer.cs",
+              "RelativeToolTip": "TSolution.Domain\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:41:02.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Enums\\Gender.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Enums\\Gender.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Enums\\Gender.cs",
+              "RelativeToolTip": "TSolution.Domain\\Enums\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:40:24.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ClaimStatus.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Enums\\ClaimStatus.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Enums\\ClaimStatus.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Enums\\ClaimStatus.cs",
+              "RelativeToolTip": "TSolution.Domain\\Enums\\ClaimStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:39:32.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PolicyStatus.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Enums\\PolicyStatus.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Enums\\PolicyStatus.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Enums\\PolicyStatus.cs",
+              "RelativeToolTip": "TSolution.Domain\\Enums\\PolicyStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:38:46.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "TSolution.Domain\\Common\\BaseEntity.cs",
+              "ToolTip": "D:\\Project ARP\\InsuranceCore\\TSolutionCoreSystem\\TSolution.Domain\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "TSolution.Domain\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:36:25.375Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
